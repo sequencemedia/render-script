@@ -1,6 +1,6 @@
 {
   "name": "render-script",
-  "version": "1.2.316",
+  "version": "1.2.317",
   "main": "./src/index.mjs",
   "type": "module",
   "author": {
